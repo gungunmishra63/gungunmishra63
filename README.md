@@ -6,9 +6,7 @@
 💡 Passionate about Software Development, Artificial Intelligence and Machine Learning  
 🌱 Currently learning Neural Networks, Deep Learning, DSA and Full-Stack Development  
 🚀 Building projects to strengthen my development and problem-solving skills
-
 ---
-
 ## 👩‍💻 About Me
 
 - 🎓 Currently pursuing **MCA**
