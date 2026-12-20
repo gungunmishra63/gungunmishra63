@@ -188,9 +188,11 @@ C++ · Data Structures · Algorithms
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gungunmishra63&bg_color=0d1117&color=38bdf8&line=8b5cf6&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+<a href="https://github.com/gungunmishra63">
+  <img src="https://img.shields.io/badge/View-GitHub%20Contribution%20Calendar-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8" alt="View GitHub contribution calendar"/>
+</a>
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=gungunmishra63&theme=onestar&no-frame=true&no-bg=true&margin-w=6&column=6"/>
+<p>See the live contribution calendar on my GitHub profile. The animation below visualizes the contribution grid.</p>
 
 </div>
 
