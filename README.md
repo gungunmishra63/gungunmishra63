@@ -120,6 +120,12 @@
 <a href="https://github.com/gungunmishra63/bank-rest-api">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=gungunmishra63&repo=bank-rest-api&theme=tokyonight&hide_border=true&description_lines_count=2" />
 </a>
+<a href="https://github.com/gungunmishra63/Salesforce-Student-Payment-CRM">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gungunmishra63&repo=Salesforce-Student-Payment-CRM&theme=tokyonight&hide_border=true&description_lines_count=2" />
+</a>
+<a href="https://github.com/gungunmishra63/DSA-Solutions">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gungunmishra63&repo=DSA-Solutions&theme=tokyonight&hide_border=true&description_lines_count=2" />
+</a>
 
 </div>
 
@@ -148,6 +154,18 @@ MySQL · SQL
 A backend API demonstrating REST endpoints, validation and basic banking operations.
 
 Python · FastAPI · Pydantic
+
+### ☁️ Salesforce Student Payment CRM
+
+A Salesforce CRM project connecting students, courses, faculty and payments with validation rules and record-triggered Flow automation.
+
+Salesforce CRM · Custom Objects · Lookup Relationships · Flow Builder
+
+### 🧩 DSA Solutions
+
+A growing collection of LeetCode problem solutions organized by algorithm and data-structure topics.
+
+C++ · Data Structures · Algorithms
 
 <p align="center">
   <a href="https://github.com/gungunmishra63?tab=repositories"><b>View all repositories →</b></a>
@@ -182,7 +200,7 @@ Python · FastAPI · Pydantic
 <img width="95%" src="https://raw.githubusercontent.com/gungunmishra63/gungunmishra63/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
 </div>
 
-<sub>To activate this animation, configure a GitHub Actions workflow to generate the snake SVG and publish it to the profile repository's output branch.</sub>
+<sub>The contribution snake is generated automatically by the repository's GitHub Actions workflow and published to the `output` branch.</sub>
 
 ---
 
