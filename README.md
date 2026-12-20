@@ -1,138 +1,172 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=250&section=header&text=Gungun%20Mishra&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20Python%20Developer&descAlignY=58&descSize=19" width="100%"/>
+</p>
 
-# Hi, I'm Gungun Mishra 👋
+<h1 align="center">Hey there, I'm Gungun 👋</h1>
+<h3 align="center">MCA Student • Aspiring AI/ML Engineer • Python Developer</h3>
 
-### 🎓 MCA Student | 🤖 Aspiring AI/ML Engineer | 💻 Python Developer
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Exploring+Artificial+Intelligence+%26+Machine+Learning;Building+with+Python+%26+Data;Learning+Deep+Learning+and+Computer+Vision;Turning+ideas+into+working+projects;Learn.+Build.+Experiment.+Repeat.+%F0%9F%9A%80" alt="Typing animation"/>
+</p>
 
-**Learning AI by building projects, experimenting with data, and turning ideas into working applications.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-gungunmishra63-181717?style=flat-square&logo=github)](https://github.com/gungunmishra63)
-[![Profile Views](https://komarev.com/ghpvc/?username=gungunmishra63&style=flat-square&color=blue)](https://github.com/gungunmishra63)
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gungunmishra63&label=PROFILE+VIEWS&color=0e7490&style=for-the-badge" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/gungunmishra63?label=FOLLOWERS&style=for-the-badge&color=2563eb" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/gungunmishra63?label=TOTAL%20STARS&style=for-the-badge&color=7c3aed" alt="GitHub stars"/>
+</p>
 
 ---
+
+<img align="right" width="340" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDB5c2RjOHBla2VlbDZvZGNhMWZwZzBnOGNsNWhudTVjZGJqZnJ5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l378c04F2fjeZ7vH2/giphy.gif" alt="Animated coding illustration"/>
 
 ## 👩‍💻 About Me
 
 - 🎓 Pursuing **MCA at JECRC University, Jaipur**.
-- 🤖 Interested in **Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision**.
-- 🐍 Enjoy working with Python, exploring ML workflows, and developing backend APIs.
-- 📊 Interested in understanding data — from preprocessing and analysis to model evaluation.
-- 🧠 I believe in learning by building: experimenting, debugging, improving, and documenting.
-- 🎯 Working towards becoming an AI/ML engineer with strong software development fundamentals.
+- 🤖 Interested in **Artificial Intelligence, Machine Learning, Deep Learning and Computer Vision**.
+- 🐍 I enjoy building with **Python**, exploring data and developing APIs.
+- 🧠 Learning model development, evaluation and explainability through hands-on projects.
+- 🌱 Improving my foundations in DSA, SQL and software development.
+- 🎯 Goal: grow into an AI/ML Engineer by learning, experimenting and building responsibly.
 
-## 🧭 My AI/ML Learning Journey
+<br clear="right"/>
 
-| Area | Exploring |
-|---|---|
-| Programming | Python, Java, C, JavaScript |
-| Machine Learning | Data preprocessing, feature engineering, classification, model evaluation |
-| Deep Learning | Neural networks, CNNs, transfer learning, ResNet |
-| Explainable AI | Grad-CAM and model interpretability |
-| Data | NumPy, Pandas, SQL, MySQL |
-| APIs & Applications | FastAPI, React, Node.js |
-| Tools | Git, GitHub, VS Code, Jupyter Notebook |
+## 🌐 Connect With Me
 
-## 🛠️ Technologies & Tools
-
-<div align="center">
-
-**Programming**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**AI / ML & Data**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-**Development & Database**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
-
-## 🚀 Featured Projects
-
-### 🩻 [MediScan AI — Chest X-ray Research Prototype](https://github.com/gungunmishra63/MediScan-AI)
-
-An educational medical-imaging research project exploring multi-label chest X-ray classification using **ResNet-18**, class-specific **Grad-CAM**, and an end-to-end application workflow.
-
-- Patient-level dataset preparation and validation.
-- Model training and held-out evaluation pipeline.
-- FastAPI backend and React dashboard.
-- Optional LangGraph-based literature research workflow.
-
-**Tech:** Python · PyTorch · ResNet-18 · Grad-CAM · FastAPI · React · MySQL · LangGraph
-
-<sub>Project status: implementation and automated tests are in place; real dataset training and end-to-end validation are pending. Educational research only — not for clinical use.</sub>
-
-### 🍱 [FoodLink-AI — Food Surplus Prediction](https://github.com/gungunmishra63/FoodLink-AI)
-
-An AI-powered project that predicts food surplus and supports matching surplus food with suitable NGOs.
-
-**Tech:** Python · Machine Learning · FastAPI · Pydantic · MySQL
-
-### 🎟️ [Ticket Booking System](https://github.com/gungunmishra63/ticket-booking-system)
-
-A database project focused on ticket reservations, SQL transactions, concurrency control, and preventing double booking.
-
-**Tech:** MySQL · SQL
-
-### 🏦 [Bank REST API](https://github.com/gungunmishra63/bank-rest-api)
-
-A backend API project demonstrating REST endpoints, request validation, and basic banking operations.
-
-**Tech:** Python · FastAPI · Pydantic
-
-### 📝 [BlogSphere AI](https://github.com/gungunmishra63/blogsphere-ai)
-
-A frontend blogging application for creating, publishing, searching, and managing blog posts.
-
-**Tech:** HTML · CSS · JavaScript · Bootstrap
-
-### 💡 [DSA Solutions](https://github.com/gungunmishra63/DSA-Solutions)
-
-A collection of programming practice problems covering core data structures and algorithms.
-
-**Tech:** C++
-
-[➡️ Explore all my repositories](https://github.com/gungunmishra63?tab=repositories)
-
-## 📚 Currently Focusing On
-
-- Strengthening Python and problem-solving skills.
-- Understanding machine-learning algorithms and evaluation metrics.
-- Learning neural networks and deep learning concepts.
-- Building practical computer-vision projects.
-- Improving SQL, API development, and software engineering fundamentals.
-
-## 🤝 Let's Connect
-
-- **GitHub:** [@gungunmishra63](https://github.com/gungunmishra63)
-- **Projects:** [Explore my repositories](https://github.com/gungunmishra63?tab=repositories)
+<p align="center">
+  <a href="https://github.com/gungunmishra63"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/gungunmishra63?tab=repositories"><img src="https://img.shields.io/badge/My_Projects-0F766E?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
 
 ---
 
-<div align="center">
+## 🧠 What I'm Exploring
 
-### 🌱 Learn. Build. Experiment. Improve.
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-0F766E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Computer_Vision-DB2777?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Data_Analytics-D97706?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Backend_Development-475569?style=for-the-badge"/>
+</p>
 
-*Thanks for visiting my profile! I'm always open to learning, collaboration, and meaningful projects.*
+## 🛠️ Tech Stack & Tools
 
-</div>
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css" />
+</p>
+
+**AI / ML & Data**
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,numpy,pandas" />
+  <img src="https://img.shields.io/badge/Computer_Vision-1D4ED8?style=flat-square"/>
+</p>
+
+**Development & Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,react,nodejs,mysql" />
+</p>
+
+**Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🩻 MediScan AI</h3>
+      <p>Educational chest X-ray research prototype exploring multi-label classification, ResNet-18 and Grad-CAM explainability.</p>
+      <p><b>Stack:</b> Python · PyTorch · FastAPI · React · MySQL · LangGraph</p>
+      <a href="https://github.com/gungunmishra63/MediScan-AI"><img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/></a>
+      <p><sub>Real-dataset training and end-to-end validation remain pending. Educational research only; not for clinical use.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍱 FoodLink-AI</h3>
+      <p>AI-based food surplus prediction and NGO matching concept designed to support better food redistribution.</p>
+      <p><b>Stack:</b> Python · FastAPI · Pydantic · MySQL · ML</p>
+      <a href="https://github.com/gungunmishra63/FoodLink-AI"><img src="https://img.shields.io/badge/VIEW_PROJECT-0F766E?style=for-the-badge&logo=github&logoColor=white"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎟️ Ticket Booking System</h3>
+      <p>Database-focused project exploring reservations, SQL transactions and concurrency control.</p>
+      <p><b>Stack:</b> MySQL · SQL</p>
+      <a href="https://github.com/gungunmishra63/ticket-booking-system"><img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏦 Bank REST API</h3>
+      <p>Backend API project demonstrating REST endpoints, request validation and basic banking operations.</p>
+      <p><b>Stack:</b> Python · FastAPI · Pydantic</p>
+      <a href="https://github.com/gungunmishra63/bank-rest-api"><img src="https://img.shields.io/badge/VIEW_PROJECT-D97706?style=for-the-badge&logo=github&logoColor=white"/></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/gungunmishra63?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=gungunmishra63&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gungunmishra63&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gungunmishra63&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gungunmishra63&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph"/>
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=gungunmishra63&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub trophies"/>
+</p>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gungunmishra63/gungunmishra63/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation"/>
+</p>
+
+<sub>Snake animation requires a GitHub Actions workflow to generate and publish the SVG to the `output` branch. Until that workflow is configured, this image may not appear.</sub>
+
+---
+
+## 🎯 Currently Focusing On
+
+- Strengthening Python, SQL and problem-solving fundamentals.
+- Understanding machine-learning algorithms and evaluation metrics.
+- Learning neural networks, CNNs and deep learning workflows.
+- Exploring explainable AI and practical computer-vision applications.
+- Building projects with clean APIs, databases and documentation.
+
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Thanks+for+visiting+my+profile!;Always+learning%2C+building+and+improving.;Let's+connect+and+create+something+meaningful!+%F0%9F%9A%80" alt="Closing typing animation"/>
+</p>
+
+<p align="center">
+  <i>“Learning never stops. Every project is another step forward.”</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%"/>
+</p>
