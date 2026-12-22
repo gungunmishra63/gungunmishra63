@@ -181,8 +181,7 @@ React · Vite · Firebase Authentication · Cloud Firestore · Chart.js
 
 ### 🛠️ IT Help Desk Practice
 
-A hands-on IT support practice project featuring 10 realistic help desk ticket scenarios, each with symptoms, priority levels, step-by-step troubleshooting and escalation guidance. Covers account lockouts and password resets, BitLocker/FileVault recovery, Wi-Fi connectivity, application access, email sync issues, suspicious emails, printer problems and recurring lockouts. Also includes a ticket CSV and a Python script to summarize ticket patterns by category.
-
+IT Help Desk project featuring 10 support ticket scenarios, troubleshooting steps, ticket prioritization, escalation, and Python-based ticket analysis.
 Python · IT Support · Troubleshooting · Ticket Management
 
 <p align="center">
