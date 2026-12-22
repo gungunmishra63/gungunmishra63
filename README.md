@@ -126,6 +126,12 @@
 <a href="https://github.com/gungunmishra63/DSA-Solutions">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=gungunmishra63&repo=DSA-Solutions&theme=tokyonight&hide_border=true&description_lines_count=2" />
 </a>
+<a href="https://github.com/gungunmishra63/ClientHub">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gungunmishra63&repo=ClientHub&theme=tokyonight&hide_border=true&description_lines_count=2" />
+</a>
+<a href="https://github.com/gungunmishra63/it-helpdesk-practice">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gungunmishra63&repo=it-helpdesk-practice&theme=tokyonight&hide_border=true&description_lines_count=2" />
+</a>
 
 </div>
 
@@ -135,7 +141,7 @@ Exploring multi-label chest X-ray classification with **ResNet-18**, **Grad-CAM*
 
 Python · PyTorch · FastAPI · React · MySQL · LangGraph
 
-<sub>Implementation and automated tests are in place; real NIH dataset training and end-to-end validation remain pending. Educational research only—not for clinical use.</sub>
+<sub>A 3-epoch ResNet-18 baseline was trained on the NIH ChestX-ray14 dataset; the model checkpoint is saved in Google Drive. Live Render inference is still pending checkpoint deployment. Educational research only—not for clinical use.</sub>
 
 ### 🍱 FoodLink-AI · Food Surplus Prediction
 
@@ -166,6 +172,18 @@ Salesforce CRM · Custom Objects · Lookup Relationships · Flow Builder
 A growing collection of LeetCode problem solutions organized by algorithm and data-structure topics.
 
 C++ · Data Structures · Algorithms
+
+### 👥 ClientHub · Customer Management Dashboard
+
+A customer management dashboard with customer and lead tracking, a visual sales pipeline, follow-up management and analytics. Includes a demo workspace with sample data.
+
+React · Vite · Firebase Authentication · Cloud Firestore · Chart.js
+
+### 🛠️ IT Help Desk Practice
+
+A collection of 10 simulated IT support tickets covering account access, device recovery, connectivity, email, printers and security-related troubleshooting.
+
+Python · IT Support · Troubleshooting · Ticket Management
 
 <p align="center">
   <a href="https://github.com/gungunmishra63?tab=repositories"><b>View all repositories →</b></a>
